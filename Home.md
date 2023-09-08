@@ -3,11 +3,11 @@ The `vga` python helper library provides a Python interface to create VGA visual
 # Installation
 In terminal
 ```sh
-pip install git+https://github.com/gwf-vis/vga-python-lib.git
+pip install git+https://github.com/vga-team/python-helper.git
 ```
 Or in Jupyter Notebook
 ```
-! pip install git+https://github.com/gwf-vis/vga-python-lib.git
+! pip install git+https://github.com/vga-team/python-helper.git
 ```
 
 # Import
