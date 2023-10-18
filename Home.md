@@ -1,4 +1,4 @@
-The `vga` python helper library provides a Python interface to create VGA visualization. 
+The `vga` python helper library provides a Python interface to create Visualizations for Geospatial Analytics (VGA). 
 
 # Installation
 In terminal
@@ -45,7 +45,7 @@ my_plugin = vga.add_plugin(config=my_config, name='plugin-name', container='side
 - The `props` property is optional. It is for props that needs to be passed into the plugin.
 - The `container_props` property is optional. It is for porps of the container.
 
-The optional properties can be set later by using corresponding functions described below.
+The optional properties can be set later by using the corresponding functions described below.
 - To set `container`:
   ```py
   vga.set_plugin_container(plugin=my_plugin, container='sidebar')
