@@ -1,4 +1,4 @@
-The `vga` python helper library provides a Python based APIs to create Visualizations for Geospatial Analytics (VGA). 
+The `vga` python helper library provides Python based APIs to create Visualizations for Geospatial Analytics (VGA). 
 
 # Installation
 In terminal
