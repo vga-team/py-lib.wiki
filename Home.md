@@ -31,6 +31,11 @@ vga.set_prefer_canvas(my_config, true)
 vga.set_view(config=my_config, center=[51, -116], zoom=10)
 ```
 
+## Use local files
+```py
+set_access_local_files(config=my_config, True)
+```
+
 ## Import a plugin
 A plugin needs to be imported before it is used.
 ```py
