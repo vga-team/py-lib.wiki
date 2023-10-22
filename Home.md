@@ -3,11 +3,11 @@ The `vga` python helper library provides Python based APIs to create Visualizati
 # Installation
 In terminal
 ```sh
-pip install git+https://github.com/vga-team/python-helper.git
+pip install git+https://github.com/vga-team/py-lib.git
 ```
 Or in Jupyter Notebook
 ```
-! pip install git+https://github.com/vga-team/python-helper.git
+! pip install git+https://github.com/vga-team/py-lib.git
 ```
 
 # Import
